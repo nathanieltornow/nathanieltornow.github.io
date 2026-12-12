@@ -28,7 +28,6 @@ publications:
     venue: Preprint
     preprint: https://arxiv.org/abs/2608.18985
     category: preprint
-    status: Under review at ASPLOS 2027.
   - title: "AtomGuard: A Verifiable Contract Between Neutral-Atom Compilers and the Hardware"
     authors:
       - Francisco Romao
