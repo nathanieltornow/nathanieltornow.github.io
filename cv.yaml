@@ -27,7 +27,6 @@ publications:
       - Pramod Bhatotia
     venue: ASPLOS'27
     preprint: https://arxiv.org/abs/2608.18985
-    status: Accepted for publication.
   - title: "AtomGuard: A Verifiable Contract Between Neutral-Atom Compilers and the Hardware"
     authors:
       - Francisco Romao
