@@ -1,0 +1,710 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="33mm" viewBox="0 0 1360 250">
+      <style>.slide{stroke:#2e306c;fill:none;stroke-width:2.75;stroke-linecap:round;stroke-linejoin:round}</style>
+      <g transform="translate(0 3)">
+      <defs><linearGradient id="stage-0-data-top" x2=".8" y2="1">
+        <stop stop-color="#fcfcff"/><stop offset="1" stop-color="#e1e3f6"/>
+      </linearGradient>
+      <g id="stage-0-data">
+        <path fill="#b7bde4" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#929bcd" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-0-data-top)" stroke="#d5d9ef" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-0-free-top" x2=".8" y2="1">
+        <stop stop-color="#8680ff"/><stop offset="1" stop-color="#5752e6"/>
+      </linearGradient>
+      <g id="stage-0-free">
+        <path fill="#4a40cf" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#3229a6" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-0-free-top)" stroke="#5850de" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-0-gate-top" x2=".8" y2="1">
+        <stop stop-color="#ffb45c"/><stop offset="1" stop-color="#ff793f"/>
+      </linearGradient>
+      <g id="stage-0-gate">
+        <path fill="#f66727" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#c6451b" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-0-gate-top)" stroke="#ef642d" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g>
+        <filter id="stage-0-blur" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="7"/>
+        </filter>
+      </defs>
+      <path filter="url(#stage-0-blur)" fill="#363286" opacity=".22" d="M190 27 370 132 190 237 10 132Z"/>
+      <path fill="#bec3e4" d="M190 18 370 122 190 226 10 122Z"/>
+      <g transform="translate(190 22)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(216 37)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(242 52)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(268 67)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(294 82)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(320 97)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(346 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(164 37)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(190 52)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(216 67)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(242 82)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(268 97)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(294 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(320 127)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(138 52)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(164 67)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(190 82)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(216 97)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(242 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(268 127)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(294 142)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(112 67)">
+
+        <g ><use xlink:href="#stage-0-gate" class="gate"/>
+
+        </g></g><g transform="translate(138 82)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(164 97)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(190 112)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(216 127)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(242 142)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(268 157)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(86 82)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(112 97)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(138 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(164 127)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(190 142)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(216 157)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(242 172)">
+
+        <g ><use xlink:href="#stage-0-gate" class="gate"/>
+
+        </g></g><g transform="translate(60 97)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(86 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(112 127)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(138 142)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(164 157)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(190 172)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(216 187)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(34 112)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(60 127)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(86 142)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(112 157)">
+
+        <g ><use xlink:href="#stage-0-data" class="data"/>
+
+        </g></g><g transform="translate(138 172)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(164 187)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g><g transform="translate(190 202)">
+
+        <g ><use xlink:href="#stage-0-free" class="free"/>
+
+        </g></g>
+
+    </g><g transform="translate(490 3)">
+      <defs><linearGradient id="stage-1-data-top" x2=".8" y2="1">
+        <stop stop-color="#fcfcff"/><stop offset="1" stop-color="#e1e3f6"/>
+      </linearGradient>
+      <g id="stage-1-data">
+        <path fill="#b7bde4" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#929bcd" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-1-data-top)" stroke="#d5d9ef" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-1-free-top" x2=".8" y2="1">
+        <stop stop-color="#8680ff"/><stop offset="1" stop-color="#5752e6"/>
+      </linearGradient>
+      <g id="stage-1-free">
+        <path fill="#4a40cf" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#3229a6" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-1-free-top)" stroke="#5850de" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-1-gate-top" x2=".8" y2="1">
+        <stop stop-color="#ffb45c"/><stop offset="1" stop-color="#ff793f"/>
+      </linearGradient>
+      <g id="stage-1-gate">
+        <path fill="#f66727" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#c6451b" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-1-gate-top)" stroke="#ef642d" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g>
+        <filter id="stage-1-blur" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="7"/>
+        </filter>
+      </defs>
+      <path filter="url(#stage-1-blur)" fill="#363286" opacity=".22" d="M190 27 370 132 190 237 10 132Z"/>
+      <path fill="#bec3e4" d="M190 18 370 122 190 226 10 122Z"/>
+      <g transform="translate(190 22)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(216 37)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(242 52)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(268 67)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(294 82)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(320 97)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(346 112)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(164 37)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="-26" data-y="15"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(-29.98163936884933)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(190 52)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="-26" data-y="15"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(-29.98163936884933)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(216 67)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(242 82)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(268 97)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(294 112)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(320 127)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(138 52)">
+
+        <g class="mover" data-x="-26" data-y="15"><use xlink:href="#stage-1-gate" class="gate"/>
+        <path class="slide" transform="rotate(-29.98163936884933)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(164 67)">
+
+        <g class="mover" data-x="-26" data-y="15"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(-29.98163936884933)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(190 82)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(216 97)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(242 112)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(268 127)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(294 142)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(112 67)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(138 82)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(164 97)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(190 112)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="-52" data-y="0"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(0)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(216 127)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="-52" data-y="0"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(0)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(242 142)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(268 157)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(86 82)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(112 97)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(138 112)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(164 127)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(190 142)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(216 157)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(242 172)">
+
+        <g ><use xlink:href="#stage-1-gate" class="gate"/>
+
+        </g></g><g transform="translate(60 97)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(86 112)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(112 127)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(138 142)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(164 157)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(190 172)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(216 187)">
+
+        <g ><use xlink:href="#stage-1-free" class="free opening"/>
+
+        </g></g><g transform="translate(34 112)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(60 127)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(86 142)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(112 157)">
+
+        <g ><use xlink:href="#stage-1-data" class="data"/>
+
+        </g></g><g transform="translate(138 172)">
+
+        <g ><use xlink:href="#stage-1-free" class="free"/>
+
+        </g></g><g transform="translate(164 187)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="26" data-y="-15"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(150.01836063115067)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g><g transform="translate(190 202)">
+        <use xlink:href="#stage-1-free" class="closing" opacity="0"/>
+        <g class="mover" data-x="26" data-y="-15"><use xlink:href="#stage-1-data" class="data"/>
+        <path class="slide" transform="rotate(150.01836063115067)" d="M-8 0H8M2-5 8 0 2 5"/>
+        </g></g>
+
+    </g><g transform="translate(980 3)">
+      <defs><linearGradient id="stage-2-data-top" x2=".8" y2="1">
+        <stop stop-color="#fcfcff"/><stop offset="1" stop-color="#e1e3f6"/>
+      </linearGradient>
+      <g id="stage-2-data">
+        <path fill="#b7bde4" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#929bcd" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-2-data-top)" stroke="#d5d9ef" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-2-free-top" x2=".8" y2="1">
+        <stop stop-color="#8680ff"/><stop offset="1" stop-color="#5752e6"/>
+      </linearGradient>
+      <g id="stage-2-free">
+        <path fill="#4a40cf" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#3229a6" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-2-free-top)" stroke="#5850de" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g><linearGradient id="stage-2-gate-top" x2=".8" y2="1">
+        <stop stop-color="#ffb45c"/><stop offset="1" stop-color="#ff793f"/>
+      </linearGradient>
+      <g id="stage-2-gate">
+        <path fill="#f66727" d="M-24 0v9q0 1.5 2 2.7l19 11q3 1.7 6 0l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="#c6451b" d="M0 10v13.55q1.5 0 3-.85l19-11q2-1.2 2-2.7V0Z"/>
+        <path fill="url(#stage-2-gate-top)" stroke="#ef642d" stroke-width=".85"
+          d="M-22-2q-4 2 0 4l19 11q3 1.7 6 0L22 2q4-2 0-4L3-13q-3-1.7-6 0Z"/>
+        <path fill="none" stroke="#fff" stroke-opacity=".68" stroke-width="1.25" d="M-22.5 1  -3 12.2q3 1.6 6 0L22.5 1"/>
+      </g>
+        <filter id="stage-2-blur" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="7"/>
+        </filter>
+      </defs>
+      <path filter="url(#stage-2-blur)" fill="#363286" opacity=".22" d="M190 27 370 132 190 237 10 132Z"/>
+      <path fill="#bec3e4" d="M190 18 370 122 190 226 10 122Z"/>
+      <g transform="translate(190 22)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(216 37)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(242 52)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(268 67)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(294 82)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(320 97)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(346 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(164 37)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(190 52)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(216 67)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(242 82)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(268 97)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(294 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(320 127)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(138 52)">
+
+        <g ><use xlink:href="#stage-2-gate" class="gate"/>
+
+        </g></g><g transform="translate(164 67)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(190 82)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(216 97)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(242 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(268 127)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(294 142)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(112 67)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(138 82)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(164 97)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(190 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(216 127)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(242 142)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(268 157)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(86 82)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(112 97)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(138 112)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(164 127)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(190 142)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(216 157)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(242 172)">
+
+        <g ><use xlink:href="#stage-2-gate" class="gate"/>
+
+        </g></g><g transform="translate(60 97)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(86 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(112 127)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(138 142)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(164 157)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(190 172)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(216 187)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(34 112)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(60 127)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(86 142)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(112 157)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(138 172)">
+
+        <g ><use xlink:href="#stage-2-free" class="free"/>
+
+        </g></g><g transform="translate(164 187)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g><g transform="translate(190 202)">
+
+        <g ><use xlink:href="#stage-2-data" class="data"/>
+
+        </g></g>
+      <g class="route">
+        <polyline points="138,52 112,67 138,82 164,97 138,112 164,127 190,142 164,157 190,172 216,187 242,172" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" pathLength="1"/>
+        <circle cx="138" cy="52" r="6" fill="white"/>
+        <g transform="translate(242 172)" stroke="white" stroke-width="3">
+          <circle r="9" fill="#ff893f"/><path d="M-9 0H9M0-9V9"/>
+        </g>
+      </g>
+    </g>
+      <path d="M408 122h54m-10-9 10 9-10 9 M898 122h54m-10-9 10 9-10 9" stroke="#878b9f" stroke-width="2.5" fill="none"/>
+    </svg>

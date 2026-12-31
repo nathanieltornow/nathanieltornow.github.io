@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <title>RushHour sliding car puzzle</title>
+  <defs>
+    <pattern id="grid" width="21" height="21" x="5" y="8" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="19" height="19" rx="4" fill="#e2e4fa"/>
+    </pattern>
+    <g id="car">
+      <rect width="40" height="19" rx="5.5" fill="currentColor"/>
+      <g class="details">
+        <path d="M1 12v1.5Q1 18 6 18h28q5 0 5-4.5V12q-1 3.8-5 3.8H6Q2 15.8 1 12" fill="#181452" opacity=".18"/>
+        <path d="M5 2h29" stroke="white" opacity=".4" stroke-linecap="round" stroke-width="1.5"/>
+        <path d="M12 3.5Q6 3.5 6 9.25T12 15Q10 9.25 12 3.5ZM24 3q7 0 7 6.2t-7 6.2q2-6.2 0-12.4Z" fill="#24204e"/>
+        <rect x="13" y="4" width="10" height="10.5" rx="2.5" fill="white" opacity=".18"/>
+        <path d="M37 4.5v2.6m0 4.4v2.6" stroke="#fff9db" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+  <style>
+    @media (max-width: 32px) {
+      .details, .squares { display: none }
+    }
+  </style>
+  <path fill="#f3f4ff" d="M92 29H100V50H92V83Q92 95 80 95H14Q2 95 2 83V17Q2 5 14 5H80Q92 5 92 17Z"/>
+  <rect class="squares" x="5" y="8" width="84" height="84" fill="url(#grid)"/>
+  <path fill="none" stroke="#4641ac" stroke-width="4" stroke-linecap="round" d="M92 25V17Q92 5 80 5H14Q2 5 2 17V83Q2 95 14 95H80Q92 95 92 83V54"/>
+  <use href="#car" color="#6658ed" transform="translate(6 49) rotate(-90)"/>
+  <use href="#car" color="#14b6ab" transform="translate(88 28) rotate(180)"/>
+  <use href="#car" color="#ffb332" x="6" y="72"/>
+  <use href="#car" color="#6658ed" transform="translate(88 51) rotate(90)"/>
+  <use href="#car" color="#ff493b" x="27" y="30"/>
+  <path d="M74 39.5H96M89 32.5l7 7-7 7" fill="none" stroke="#f43e30" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

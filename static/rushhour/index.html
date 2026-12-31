@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RushHour · ASPLOS 2027</title>
+  <meta name="description" content="RushHour reconfigures a quantum chip’s routing space as a circuit runs. Explore dynamic lattice surgery and its impact on chip size and execution time.">
+  <meta name="citation_title" content="RushHour: A Dynamically Reconfigurable Lattice Surgery Architecture">
+  <meta name="citation_author" content="Nathaniel Tornow">
+  <meta name="citation_author" content="Aleksandra Świerkowska">
+  <meta name="citation_author" content="Peter Wegmann">
+  <meta name="citation_author" content="Pramod Bhatotia">
+  <meta name="citation_conference_title" content="ASPLOS 2027">
+  <meta name="citation_arxiv_id" content="2608.18985">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.18985">
+  <noscript><style>.results { display: none }</style></noscript>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lattice.js"></script>
+  <script defer src="page.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="figures.js"></script>
+  <script defer src="program.js"></script>
+</head>
+<body id="top">
+  <main>
+    <header>
+      <p class="venue"><a href="https://www.asplos-conference.org/asplos2027/">ASPLOS 2027</a></p>
+      <h1><span class="brand"><img src="mark.svg" width="82" height="82" alt="">RushHour</span>
+        <span class="subtitle">A Dynamically Reconfigurable Lattice Surgery Architecture</span>
+      </h1>
+      <div class="authors">
+        <a href="https://nathanieltornow.github.io/">Nathaniel Tornow</a>
+        <a href="https://aswierkowska.github.io/">Aleksandra Świerkowska</a>
+        <a href="https://wegii.github.io/">Peter Wegmann</a>
+        <a href="https://dse.in.tum.de/bhatotia/">Pramod Bhatotia</a>
+      </div>
+      <p class="affiliation">Technical University of Munich</p>
+      <nav aria-label="Paper resources">
+        <a class="button primary" href="https://arxiv.org/pdf/2608.18985">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></svg>
+          Paper
+        </a>
+        <a class="button" href="https://arxiv.org/abs/2608.18985">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 3 14 18M6 20l5.8-7.5M14 9.5 19 3M5 10l10 11"/></svg>
+          arXiv
+        </a>
+        <a class="button" href="#scheduling">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>
+          Demo
+        </a>
+        <a class="button" href="#bibtex">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3H7c-2 0-2 2-2 4v2q0 3-3 3 3 0 3 3v2c0 2 0 4 2 4h1M16 3h1c2 0 2 2 2 4v2q0 3 3 3-3 0-3 3v2c0 2 0 4-2 4h-1"/></svg>
+          BibTeX
+        </a>
+      </nav>
+    </header>
+
+    <figure id="example" class="walkthrough" aria-label="How RushHour routes a controlled-NOT gate">
+      <img class="static" src="corridor.svg" alt="The initial layout, parallel slides, and the path used by the CNOT gate.">
+      <div class="stages" hidden>
+        <div class="stage">
+          <div class="board"></div>
+          <button class="step" disabled><span>1</span>Initial layout</button>
+        </div>
+        <svg class="arrow" aria-hidden="true" viewBox="0 0 68 20"><path d="M2 10h61m-9-8 9 8-9 8"/></svg>
+        <div class="stage">
+          <div class="board"></div>
+          <button class="step" disabled><span>2</span>Reconfigure</button>
+        </div>
+        <svg class="arrow" aria-hidden="true" viewBox="0 0 68 20"><path d="M2 10h61m-9-8 9 8-9 8"/></svg>
+        <div class="stage">
+          <div class="board"></div>
+          <button class="step" disabled><span>3</span>Execute CNOT</button>
+        </div>
+      </div>
+      <figcaption>
+        <p class="sr-only">The initial routing corridor misses the two qubits. Patches slide in parallel, opening a path between the control and target for a controlled-NOT gate.</p>
+        <div class="legend">
+          <span>Data qubit</span><span>Routing corridor</span><span>Gate operands</span>
+        </div>
+        <button id="replay" hidden>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.4 7M3 4v7h7"/></svg>
+          Replay
+        </button>
+      </figcaption>
+    </figure>
+
+    <article>
+      <section id="abstract">
+        <h2>Abstract</h2>
+        <p>How much of a quantum chip should we reserve for communication? In surface-code quantum computers, each logical qubit occupies a patch of physical qubits. Lattice surgery connects distant patches through paths of auxiliary qubits. Reserving more paths allows gates to run in parallel but leaves room for fewer logical qubits. Packing the patches tightly forces gates to wait for the same paths.</p>
+        <p>We introduce <strong>RushHour, a lattice surgery architecture that moves routing space to the qubits that need it.</strong> The compiler rearranges patches as the circuit progresses and prepares resource states next to the gates that consume them. Across quantum arithmetic, simulation, and optimization workloads, RushHour fits circuits on smaller chips and runs them faster when space is scarce. On large chips, it matches the performance of the fastest static designs.</p>
+      </section>
+
+      <section id="results">
+        <h2>Running Larger Circuits on Smaller Chips</h2>
+        <figure class="results">
+          <div class="plots">
+            <div class="plot">
+              <h3>Which circuits fit?</h3>
+              <div class="key"><span>RushHour</span><span>LSQCA</span></div>
+              <div data-plot="coverage" aria-label="Share of circuits that fit on a chip of a given size"></div>
+            </div>
+            <div class="plot">
+              <h3>How much faster is RushHour?</h3>
+              <div class="unit">Median speedup over the fastest alternative</div>
+              <div data-plot="speed" aria-label="Median speedup as a function of chip size"></div>
+            </div>
+          </div>
+          <figcaption>Chip size is relative to each circuit’s physical minimum, the smallest chip that could run it under the idealized FLASQ resource model.</figcaption>
+        </figure>
+        <p>We compiled circuits for a range of chip sizes and compared RushHour with six compilers and two resource models. <strong>For 86% of the circuits, the smallest chip that could run RushHour was too small for every other design we tested.</strong> RushHour runs every circuit at about 1.8× the physical minimum. LSQCA, the first static design to do so, needs about 2.1×.</p>
+        <p>When several designs fit on the same chip, we compare their expected time to a successful run. This accounts for retries by dividing the duration of one attempt by its probability of success. Relative to the fastest feasible alternative for each circuit, <strong>RushHour achieves a median speedup of 7.2× at 1.5× the physical minimum and 2.3× at twice the minimum.</strong> We exclude circuits that only RushHour can run from these medians.</p>
+        <p>What if we care about both space and time? We multiply the number of physical qubits by the expected time to success to get the cost in qubit-seconds. At twice the physical minimum, the cheapest feasible alternative costs a median of 2.3× as many qubit-seconds as RushHour. On very large chips, the two costs converge.</p>
+      </section>
+
+      <section id="system">
+        <h2>System Design</h2>
+        <figure class="system-flow" aria-label="How the compiler translates a circuit into lattice instructions">
+          <div class="endpoint">
+            <svg viewBox="0 0 146 86" role="img" aria-label="A circuit with H, CNOT and T gates">
+              <g stroke="#787e9d" stroke-width="1.8"><path d="M4 13H142M4 43H142M4 73H142"/></g>
+              <g stroke="#5047d8" stroke-width="2.5" fill="white">
+                <path d="M54 13V43M118 73V43"/>
+                <circle cx="54" cy="13" r="3" fill="#5047d8"/><circle cx="54" cy="43" r="9"/>
+                <circle cx="118" cy="73" r="3" fill="#5047d8"/><circle cx="118" cy="43" r="9"/>
+                <path d="M45 43h18m-9-9v18M109 43h18m-9-9v18"/>
+              </g>
+              <rect x="11" y="1" width="24" height="24" rx="5" fill="#5147d9"/>
+              <rect x="74" y="31" width="24" height="24" rx="5" fill="#ff985e"/>
+              <g font-size="15" font-weight="650" text-anchor="middle">
+                <text x="23" y="18.5" fill="white">H</text><text x="86" y="48.5" fill="#512201">T</text>
+              </g>
+            </svg>
+            <div><b>Logical circuit</b><span>+ chip size</span></div>
+          </div>
+          <svg class="flow-arrow" aria-hidden="true" viewBox="0 0 48 20"><path d="M1 10h44m-8-8 8 8-8 8"/></svg>
+          <div class="compiler">
+            <b>RushHour compiler</b>
+            <span>Choose a grid, place qubits, schedule gates</span>
+            <svg viewBox="0 0 44 31" aria-hidden="true"><path d="M12 1v28m-6-6 6 6 6-6M32 30V2m-6 6 6-6 6 6"/></svg>
+            <div class="manager"><b>Lattice Management Unit</b><span>Track positions, find paths, move patches</span></div>
+          </div>
+          <svg class="flow-arrow" aria-hidden="true" viewBox="0 0 48 20"><path d="M1 10h44m-8-8 8 8-8 8"/></svg>
+          <div class="endpoint">
+            <svg viewBox="0 0 146 86" role="img" aria-label="A gate routed on the reconfigured lattice">
+              <defs><rect id="mini-tile" width="19" height="19" rx="4"/></defs>
+              <g fill="#e0e3f4" transform="translate(8 0)">
+                <use href="#mini-tile" fill="#ff914e"/><use href="#mini-tile" x="22"/><use href="#mini-tile" x="44" fill="#655bee"/><use href="#mini-tile" x="66"/><use href="#mini-tile" x="88"/><use href="#mini-tile" x="110"/>
+                <use href="#mini-tile" y="22" fill="#655bee"/><use href="#mini-tile" x="22" y="22" fill="#655bee"/><use href="#mini-tile" x="44" y="22" fill="#655bee"/><use href="#mini-tile" x="66" y="22"/><use href="#mini-tile" x="88" y="22"/><use href="#mini-tile" x="110" y="22"/>
+                <use href="#mini-tile" y="44" fill="#655bee"/><use href="#mini-tile" x="22" y="44"/><use href="#mini-tile" x="44" y="44" fill="#655bee"/><use href="#mini-tile" x="66" y="44" fill="#655bee"/><use href="#mini-tile" x="88" y="44" fill="#655bee"/><use href="#mini-tile" x="110" y="44" fill="#655bee"/>
+                <use href="#mini-tile" y="66"/><use href="#mini-tile" x="22" y="66"/><use href="#mini-tile" x="44" y="66"/><use href="#mini-tile" x="66" y="66" fill="#655bee"/><use href="#mini-tile" x="88" y="66" fill="#ff914e"/><use href="#mini-tile" x="110" y="66"/>
+              </g>
+              <path d="M17.5 9.5v22h44v22h44v22" stroke="white" fill="none" stroke-width="3"/>
+              <circle cx="17.5" cy="9.5" r="4" fill="white"/><circle cx="105.5" cy="75.5" r="5" fill="none" stroke="white" stroke-width="2.5"/>
+            </svg>
+            <div><b>Dynamic lattice</b><span>Timed instructions</span></div>
+          </div>
+        </figure>
+        <p>RushHour takes a logical circuit and a chip size as input. The <strong>compiler</strong> chooses a grid, places qubits, and schedules gates. It tries several placements, including one that puts frequently interacting qubits close together and another that places them near free tiles.</p>
+        <p>Consider a gate between two qubits. The compiler refers to the same two qubits by name even as their physical locations change. The <strong>Lattice Management Unit</strong> looks up the current positions and boundary orientations in a translation table. Its access engine searches for a path through available tiles. If no ready gate fits, the reconfiguration engine selects a new corridor. It tries to serve as many blocked gates as possible and breaks ties by moving fewer patches.</p>
+        <p>The <strong>RushHour instruction set</strong> records the resulting slides, state preparations, and gates. Each instruction can start as soon as its operands and tiles are free. The compiler plans the moves ahead of time, so the chip can change its layout during execution without waiting for a routing decision.</p>
+      </section>
+
+      <section id="architecture">
+        <h2>Moving the Routing Corridor in One Round</h2>
+        <p><strong>The corridor can move across the chip while each patch moves at most one tile along each axis.</strong> Consider a row of patches with a gap at the left. If all patches simultaneously shift one tile to the left, the gap appears at the far right.</p>
+        <figure class="shift" aria-label="Four patches slide left together in one round">
+          <div><b>Before</b><div class="row"><i>Gap</i><span>a</span><span>b</span><span>c</span><span>d</span></div></div>
+          <svg class="flow-arrow" aria-hidden="true" viewBox="0 0 48 20"><path d="M1 10h44m-8-8 8 8-8 8"/></svg>
+          <div><b>One round later</b><div class="row"><span>a</span><span>b</span><span>c</span><span>d</span><i>Gap</i></div></div>
+        </figure>
+        <p>RushHour coordinates these shifts across rows and columns so that the free tiles form a connected staircase after each move. Under the paper’s walking model, all shifts take place in one logical round. In the <a href="#example">opening example</a>, 36 logical qubits share a 7 × 7 grid. Initially, neither orange patch touches the 13 free tiles. Eight patches slide to bring the corridor to both qubits, opening a path for a controlled-NOT (CNOT) gate.</p>
+      </section>
+
+      <section id="scheduling">
+        <h2>One Reconfiguration Can Serve Several Gates</h2>
+        <p>How does the compiler decide when to move the patches? Follow six qubits, <em>a</em> through <em>f</em>, on a grid with 20 data patches and 10 free tiles. The compiler can use the free tiles to connect qubits or to prepare a state for a later gate.</p>
+        <figure id="program" hidden aria-label="Animated execution of the example circuit">
+          <div class="scene">
+            <div class="model">
+              <svg viewBox="0 0 360 300" role="img" aria-label="Top-down view of the six by five lattice"></svg>
+            </div>
+            <div class="program-list" role="group" aria-label="Jump to an instruction">
+              <div class="list-label">Example program <span>Rounds</span></div>
+              <div class="original"></div>
+              <div class="list-label">S gate extension</div>
+              <div class="extension"></div>
+            </div>
+          </div>
+          <select class="jump" aria-label="Jump to an instruction"></select>
+          <div class="controls">
+            <button class="prev" title="Previous instruction" aria-label="Previous instruction">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5v14"/><path fill="currentColor" d="M19 5v14L8 12Z"/></svg>
+            </button>
+            <button class="toggle" aria-label="Play">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z" fill="currentColor"/></svg>
+            </button>
+            <button class="next" title="Next instruction" aria-label="Next instruction">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 5v14"/><path fill="currentColor" d="M5 5v14l11-7Z"/></svg>
+            </button>
+            <input type="range" min="0" max="9.5" step="0.01" value="0" aria-label="Logical round">
+            <span class="round"></span>
+            <select aria-label="Playback speed">
+              <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option>
+            </select>
+          </div>
+          <figcaption aria-live="polite" aria-atomic="true"></figcaption>
+        </figure>
+        <p class="demo-note">The <a href="https://arxiv.org/pdf/2608.18985">paper’s example</a> ends at round 8. During a standard CNOT, ZZ and XX mark two successive parity measurements. We append an S gate to show how RushHour prepares and consumes a |Y⟩ state.</p>
+        <p>Consider the first two CNOTs in the example program. Both target <em>c</em>, so they run in sequence. The first connects <em>b</em> to <em>c</em> and the second connects <em>d</em> to <em>c</em>. The same corridor serves both. While the second CNOT runs, RushHour uses a free tile near <em>a</em> to prepare the magic state that its T gate needs. <strong>Two rounds of preparation fit entirely inside the two rounds of the CNOT.</strong></p>
+        <p>The T gate consumes the magic state in a joint ZZ measurement with <em>a</em>. The outcome can require a correction, which uses a Y-basis measurement on the spent magic patch.</p>
+        <p>The same layout cannot connect the required edges of <em>e</em> and <em>f</em> for the final CNOT. RushHour overlaps the correction with a second move and the preparation of an entangled pair of qubits. This Bell pair lets the two ends of the CNOT operate in parallel, reducing the gate itself from two rounds to one.</p>
+        <p class="extension-note">In the added S gate, <strong>preparing |Y⟩ takes half a round.</strong> The compiler reuses a tile that the last CNOT just released. A one-round ZZ measurement between <em>a</em> and the fresh |Y⟩ state completes the gate.</p>
+      </section>
+
+      <section id="reconfiguration">
+        <h2>How Often Does the Lattice Need to Move?</h2>
+        <p>We froze the routing corridor after placing the qubits and tried to compile each circuit again. <strong>Below 1.5 tiles per logical qubit, every layout required at least one move.</strong> Between 1.5 and 3 tiles per qubit, only 9% of configurations still compiled. At five or more tiles per qubit, every configuration worked with a fixed corridor.</p>
+        <figure class="fixed results">
+          <h3>Which layouts still compile with a fixed corridor?</h3>
+          <div data-plot="fixed" aria-label="Share of configurations that still compile, grouped by tiles per logical qubit"></div>
+        </figure>
+        <p>Yet even on tightly packed layouts, most gates reuse a path that is already available. Below two tiles per logical qubit, RushHour reshapes the corridor only <strong>once per 140 gates</strong> that use auxiliary qubits, on average. Patch motion accounts for 0.14% of occupied space–time in these layouts.</p>
+      </section>
+
+      <section id="parallelism">
+        <h2>More Space Lets RushHour Prepare Gates in Parallel</h2>
+        <figure class="results">
+          <div class="plots">
+            <div class="plot"><h3>Schedule length</h3><div class="unit">Relative to the dependency limit</div>
+              <div data-plot="overhead" aria-label="Schedule length divided by the shortest possible schedule"></div>
+            </div>
+            <div class="plot"><h3>Magic states in preparation</h3><div class="unit">Average number at any one time</div>
+              <div data-plot="magic" aria-label="Number of simultaneous magic-state preparations"></div>
+            </div>
+          </div>
+          <figcaption>Each point shows the median for a group of layouts with similar space per qubit. A schedule at 1× would have no delays beyond those required by the circuit’s gate dependencies.</figcaption>
+        </figure>
+        <p>Extra tiles let the compiler prepare several magic states concurrently and reserve Bell pairs before their CNOTs become ready. The median share of CNOTs that use Bell pairs rises from 57% in the tightest group to 98% in the roomiest. On tightly packed layouts, the median number of simultaneous magic-state preparations is about 1.5. With more than three tiles per qubit, it rises to about eight. At five or more tiles per qubit, <strong>the median schedule is within 10% of the limit set by the circuit’s dependencies.</strong> The remaining gates largely have to wait for one another.</p>
+      </section>
+
+      <section id="tradeoff">
+        <h2>When Do More Physical Qubits Stop Helping?</h2>
+        <figure class="results">
+          <div class="plots">
+            <div class="plot"><h3>24-qubit Fourier transform</h3><div class="unit">Expected time to success (ms)</div>
+              <div data-plot="qft_n24" aria-label="Expected runtime for the Fourier transform"></div>
+            </div>
+            <div class="plot"><h3>100-qubit Ising simulation</h3><div class="unit">Expected time to success (ms)</div>
+              <div data-plot="ising1d_n100" aria-label="Expected runtime for Ising simulation"></div>
+            </div>
+          </div>
+          <figcaption>Each point is a RushHour schedule. Moving right uses more physical qubits. Moving down reduces the expected time to a successful run. Select a point to see its exact chip size.</figcaption>
+        </figure>
+        <p>For a 24-qubit quantum Fourier transform, increasing the chip from 9,793 to 19,249 physical qubits reduces the expected time to success from <strong>288 ms to 79 ms</strong>. For the 100-qubit Ising simulation, the curve eventually flattens. Increasing the chip from roughly 165,000 to 646,000 physical qubits saves less than a millisecond on a run that takes about 0.71 seconds.</p>
+        <p>To find these choices, the compiler varies the grid shape, initial qubit placement, and code distance, which determines how much error protection each patch receives. For each chip budget, it keeps the fastest feasible schedule. Across the suite, RushHour offers a median of <strong>22 distinct trade-offs between chip size and runtime per circuit</strong>. The corresponding medians for the static designs range from two to five.</p>
+      </section>
+
+      <section id="bibtex">
+        <div class="citation-heading">
+          <h2>BibTeX</h2>
+          <button id="copy" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>
+            <span aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <pre><code>@inproceedings{tornow2027rushhour,
+  title     = {{RushHour}: A Dynamically Reconfigurable Lattice Surgery Architecture},
+  author    = {Tornow, Nathaniel and Świerkowska, Aleksandra and
+               Wegmann, Peter and Bhatotia, Pramod},
+  booktitle = {ACM International Conference on Architectural Support for
+               Programming Languages and Operating Systems (ASPLOS)},
+  year      = {2027},
+  eprint    = {2608.18985},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2608.18985}
+}</code></pre>
+      </section>
+    </article>
+    <footer>
+      <span>RushHour · ASPLOS 2027</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

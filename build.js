@@ -14,6 +14,7 @@ function pubLinks(pub) {
   const parts = [];
   if (pub.url) parts.push(`<a href="${pub.url}">paper</a>`);
   if (pub.preprint) parts.push(`<a href="${pub.preprint}">preprint</a>`);
+  if (pub.project) parts.push(`<a href="${pub.project}">project</a>`);
   if (pub.slides) parts.push(`<a href="${pub.slides}">slides</a>`);
   // if (pub.video) parts.push(`<a href="${pub.video}">video</a>`);
   if (pub.code) parts.push(`<a href="${pub.code}">code</a>`);
@@ -306,9 +307,7 @@ fs.writeFileSync(path.join(dist, 'index.html'), html);
 
 const staticDir = path.join(__dirname, 'static');
 if (fs.existsSync(staticDir)) {
-  for (const file of fs.readdirSync(staticDir)) {
-    fs.copyFileSync(path.join(staticDir, file), path.join(dist, file));
-  }
+  fs.cpSync(staticDir, dist, { recursive: true });
 }
 
 console.log('Built dist/index.html');

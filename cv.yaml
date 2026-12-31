@@ -19,7 +19,7 @@ news:
   - date: Nov 2025
     text: <a href="https://www.doi.org/10.1145/3712285.3759785">Qonductor</a> named a Best Student Paper Award Finalist at SC'25.
 publications:
-  - title: "RushHour: A Dynamically Reconfigurable Lattice-Surgery Architecture"
+  - title: "RushHour: A Dynamically Reconfigurable Lattice Surgery Architecture"
     authors:
       - Nathaniel Tornow
       - Aleksandra Świerkowska
@@ -27,6 +27,7 @@ publications:
       - Pramod Bhatotia
     venue: ASPLOS'27
     preprint: https://arxiv.org/abs/2608.18985
+    project: /rushhour/
   - title: "AtomGuard: A Verifiable Contract Between Neutral-Atom Compilers and the Hardware"
     authors:
       - Francisco Romao
