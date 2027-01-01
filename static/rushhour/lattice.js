@@ -14,9 +14,9 @@
   const cells = Array.from({ length: 49 }, (_, n) => [Math.floor(n / 7), n % 7]);
   const path = [[2,0],[3,0],[3,1],[3,2],[4,2],[4,3],[4,4],[5,4],[5,5],[5,6],[4,6]];
   const palette = {
-    data: ['#fcfcff','#e1e3f6','#b7bde4','#929bcd','#d5d9ef'],
-    free: ['#8680ff','#5752e6','#4a40cf','#3229a6','#5850de'],
-    gate: ['#ffb45c','#ff793f','#f66727','#c6451b','#ef642d'],
+    data: ['#ffffff','#e4e9ec','#acb8c2','#899aa9','#b0bcc6'],
+    free: ['#5788ae','#2e5e88','#224b6c','#133858','#244e71'],
+    gate: ['#fbb563','#e68132','#c15e1e','#9a491d','#ad5218'],
   };
 
   function tile(id, [light, dark, left, right, edge]) {
@@ -60,14 +60,14 @@
           <feGaussianBlur stdDeviation="7"/>
         </filter>
       </defs>
-      <path filter="url(#${prefix}blur)" fill="#363286" opacity=".22" d="M190 27 370 132 190 237 10 132Z"/>
-      <path fill="#bec3e4" d="M190 18 370 122 190 226 10 122Z"/>
+      <path filter="url(#${prefix}blur)" fill="#242625" opacity=".22" d="M190 27 370 132 190 237 10 132Z"/>
+      <path fill="#acb6bd" d="M190 18 370 122 190 226 10 122Z"/>
       ${pieces}
       ${stage === 2 ? `<g class="route">
         <polyline points="${route.join(' ')}" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" pathLength="1"/>
         <circle cx="${cx}" cy="${cy}" r="6" fill="white"/>
         <g transform="translate(${tx} ${ty})" stroke="white" stroke-width="3">
-          <circle r="9" fill="#ff893f"/><path d="M-9 0H9M0-9V9"/>
+          <circle r="9" fill="#e0833b"/><path d="M-9 0H9M0-9V9"/>
         </g>
       </g>` : ''}
     `;
@@ -77,9 +77,9 @@
   if (typeof document === 'undefined') {
     const diagrams = [0, 1, 2].map(n => `<g transform="translate(${490 * n} 3)">${draw(n)}</g>`);
     console.log(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="33mm" viewBox="0 0 1360 250">
-      <style>.slide{stroke:#2e306c;fill:none;stroke-width:2.75;stroke-linecap:round;stroke-linejoin:round}</style>
+      <style>.slide{stroke:#1c344b;fill:none;stroke-width:2.75;stroke-linecap:round;stroke-linejoin:round}</style>
       ${diagrams.join('').replaceAll('use href=', 'use xlink:href=')}
-      <path d="M408 122h54m-10-9 10 9-10 9 M898 122h54m-10-9 10 9-10 9" stroke="#878b9f" stroke-width="2.5" fill="none"/>
+      <path d="M408 122h54m-10-9 10 9-10 9 M898 122h54m-10-9 10 9-10 9" stroke="#303030" stroke-width="2.5" fill="none"/>
     </svg>`.replaceAll(/ +\n/g, '\n'));
     return;
   }

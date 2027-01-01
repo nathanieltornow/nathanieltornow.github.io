@@ -15,6 +15,7 @@
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.18985">
   <noscript><style>.results { display: none }</style></noscript>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/lmroman12-regular.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="lattice.js"></script>
   <script defer src="page.js"></script>
@@ -25,10 +26,11 @@
 <body id="top">
   <main>
     <header>
-      <p class="venue"><a href="https://www.asplos-conference.org/asplos2027/">ASPLOS 2027</a></p>
-      <h1><span class="brand"><img src="mark.svg" width="82" height="82" alt="">RushHour</span>
-        <span class="subtitle">A Dynamically Reconfigurable Lattice Surgery Architecture</span>
-      </h1>
+      <div class="running">
+        <a href="https://www.asplos-conference.org/asplos2027/">ASPLOS 2027</a>
+        <span>Tornow et al.</span>
+      </div>
+      <h1>RushHour: A Dynamically Reconfigurable Lattice Surgery Architecture</h1>
       <div class="authors">
         <a href="https://nathanieltornow.github.io/">Nathaniel Tornow</a>
         <a href="https://aswierkowska.github.io/">Aleksandra Świerkowska</a>
@@ -37,22 +39,10 @@
       </div>
       <p class="affiliation">Technical University of Munich</p>
       <nav aria-label="Paper resources">
-        <a class="button primary" href="https://arxiv.org/pdf/2608.18985">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></svg>
-          Paper
-        </a>
-        <a class="button" href="https://arxiv.org/abs/2608.18985">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 3 14 18M6 20l5.8-7.5M14 9.5 19 3M5 10l10 11"/></svg>
-          arXiv
-        </a>
-        <a class="button" href="#scheduling">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>
-          Demo
-        </a>
-        <a class="button" href="#bibtex">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3H7c-2 0-2 2-2 4v2q0 3-3 3 3 0 3 3v2c0 2 0 4 2 4h1M16 3h1c2 0 2 2 2 4v2q0 3 3 3-3 0-3 3v2c0 2 0 4-2 4h-1"/></svg>
-          BibTeX
-        </a>
+        <a href="https://arxiv.org/pdf/2608.18985">Paper (PDF)</a>
+        <a href="https://arxiv.org/abs/2608.18985">arXiv</a>
+        <a href="#scheduling">Demo</a>
+        <a href="#bibtex">BibTeX</a>
       </nav>
     </header>
 
@@ -61,21 +51,20 @@
       <div class="stages" hidden>
         <div class="stage">
           <div class="board"></div>
-          <button class="step" disabled><span>1</span>Initial layout</button>
+          <button class="step" disabled><span>(a)</span>Initial layout</button>
         </div>
         <svg class="arrow" aria-hidden="true" viewBox="0 0 68 20"><path d="M2 10h61m-9-8 9 8-9 8"/></svg>
         <div class="stage">
           <div class="board"></div>
-          <button class="step" disabled><span>2</span>Reconfigure</button>
+          <button class="step" disabled><span>(b)</span>Reconfigure</button>
         </div>
         <svg class="arrow" aria-hidden="true" viewBox="0 0 68 20"><path d="M2 10h61m-9-8 9 8-9 8"/></svg>
         <div class="stage">
           <div class="board"></div>
-          <button class="step" disabled><span>3</span>Execute CNOT</button>
+          <button class="step" disabled><span>(c)</span>Execute CNOT</button>
         </div>
       </div>
-      <figcaption>
-        <p class="sr-only">The initial routing corridor misses the two qubits. Patches slide in parallel, opening a path between the control and target for a controlled-NOT gate.</p>
+      <div class="figure-tools">
         <div class="legend">
           <span>Data qubit</span><span>Routing corridor</span><span>Gate operands</span>
         </div>
@@ -83,7 +72,8 @@
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.4 7M3 4v7h7"/></svg>
           Replay
         </button>
-      </figcaption>
+      </div>
+      <figcaption>Patches slide in parallel to open a path between the control and target of a CNOT gate.</figcaption>
     </figure>
 
     <article>
@@ -120,15 +110,15 @@
         <figure class="system-flow" aria-label="How the compiler translates a circuit into lattice instructions">
           <div class="endpoint">
             <svg viewBox="0 0 146 86" role="img" aria-label="A circuit with H, CNOT and T gates">
-              <g stroke="#787e9d" stroke-width="1.8"><path d="M4 13H142M4 43H142M4 73H142"/></g>
-              <g stroke="#5047d8" stroke-width="2.5" fill="white">
+              <g stroke="#545c62" stroke-width="1.8"><path d="M4 13H142M4 43H142M4 73H142"/></g>
+              <g stroke="#274f7b" stroke-width="2.5" fill="white">
                 <path d="M54 13V43M118 73V43"/>
-                <circle cx="54" cy="13" r="3" fill="#5047d8"/><circle cx="54" cy="43" r="9"/>
-                <circle cx="118" cy="73" r="3" fill="#5047d8"/><circle cx="118" cy="43" r="9"/>
+                <circle cx="54" cy="13" r="3" fill="#274f7b"/><circle cx="54" cy="43" r="9"/>
+                <circle cx="118" cy="73" r="3" fill="#274f7b"/><circle cx="118" cy="43" r="9"/>
                 <path d="M45 43h18m-9-9v18M109 43h18m-9-9v18"/>
               </g>
-              <rect x="11" y="1" width="24" height="24" rx="5" fill="#5147d9"/>
-              <rect x="74" y="31" width="24" height="24" rx="5" fill="#ff985e"/>
+              <rect x="11" y="1" width="24" height="24" rx="1" fill="#274f7b"/>
+              <rect x="74" y="31" width="24" height="24" rx="1" fill="#f1ae6e"/>
               <g font-size="15" font-weight="650" text-anchor="middle">
                 <text x="23" y="18.5" fill="white">H</text><text x="86" y="48.5" fill="#512201">T</text>
               </g>
@@ -145,18 +135,19 @@
           <svg class="flow-arrow" aria-hidden="true" viewBox="0 0 48 20"><path d="M1 10h44m-8-8 8 8-8 8"/></svg>
           <div class="endpoint">
             <svg viewBox="0 0 146 86" role="img" aria-label="A gate routed on the reconfigured lattice">
-              <defs><rect id="mini-tile" width="19" height="19" rx="4"/></defs>
-              <g fill="#e0e3f4" transform="translate(8 0)">
-                <use href="#mini-tile" fill="#ff914e"/><use href="#mini-tile" x="22"/><use href="#mini-tile" x="44" fill="#655bee"/><use href="#mini-tile" x="66"/><use href="#mini-tile" x="88"/><use href="#mini-tile" x="110"/>
-                <use href="#mini-tile" y="22" fill="#655bee"/><use href="#mini-tile" x="22" y="22" fill="#655bee"/><use href="#mini-tile" x="44" y="22" fill="#655bee"/><use href="#mini-tile" x="66" y="22"/><use href="#mini-tile" x="88" y="22"/><use href="#mini-tile" x="110" y="22"/>
-                <use href="#mini-tile" y="44" fill="#655bee"/><use href="#mini-tile" x="22" y="44"/><use href="#mini-tile" x="44" y="44" fill="#655bee"/><use href="#mini-tile" x="66" y="44" fill="#655bee"/><use href="#mini-tile" x="88" y="44" fill="#655bee"/><use href="#mini-tile" x="110" y="44" fill="#655bee"/>
-                <use href="#mini-tile" y="66"/><use href="#mini-tile" x="22" y="66"/><use href="#mini-tile" x="44" y="66"/><use href="#mini-tile" x="66" y="66" fill="#655bee"/><use href="#mini-tile" x="88" y="66" fill="#ff914e"/><use href="#mini-tile" x="110" y="66"/>
+              <defs><rect id="mini-tile" width="19" height="19" rx="1"/></defs>
+              <g fill="#e1e6e9" transform="translate(8 0)">
+                <use href="#mini-tile" fill="#d87632"/><use href="#mini-tile" x="22"/><use href="#mini-tile" x="44" fill="#37668f"/><use href="#mini-tile" x="66"/><use href="#mini-tile" x="88"/><use href="#mini-tile" x="110"/>
+                <use href="#mini-tile" y="22" fill="#37668f"/><use href="#mini-tile" x="22" y="22" fill="#37668f"/><use href="#mini-tile" x="44" y="22" fill="#37668f"/><use href="#mini-tile" x="66" y="22"/><use href="#mini-tile" x="88" y="22"/><use href="#mini-tile" x="110" y="22"/>
+                <use href="#mini-tile" y="44" fill="#37668f"/><use href="#mini-tile" x="22" y="44"/><use href="#mini-tile" x="44" y="44" fill="#37668f"/><use href="#mini-tile" x="66" y="44" fill="#37668f"/><use href="#mini-tile" x="88" y="44" fill="#37668f"/><use href="#mini-tile" x="110" y="44" fill="#37668f"/>
+                <use href="#mini-tile" y="66"/><use href="#mini-tile" x="22" y="66"/><use href="#mini-tile" x="44" y="66"/><use href="#mini-tile" x="66" y="66" fill="#37668f"/><use href="#mini-tile" x="88" y="66" fill="#d87632"/><use href="#mini-tile" x="110" y="66"/>
               </g>
               <path d="M17.5 9.5v22h44v22h44v22" stroke="white" fill="none" stroke-width="3"/>
               <circle cx="17.5" cy="9.5" r="4" fill="white"/><circle cx="105.5" cy="75.5" r="5" fill="none" stroke="white" stroke-width="2.5"/>
             </svg>
             <div><b>Dynamic lattice</b><span>Timed instructions</span></div>
           </div>
+          <figcaption>The compiler and the Lattice Management Unit turn a circuit into timed instructions.</figcaption>
         </figure>
         <p>RushHour takes a logical circuit and a chip size as input. The <strong>compiler</strong> chooses a grid, places qubits, and schedules gates. It tries several placements, including one that puts frequently interacting qubits close together and another that places them near free tiles.</p>
         <p>Consider a gate between two qubits. The compiler refers to the same two qubits by name even as their physical locations change. The <strong>Lattice Management Unit</strong> looks up the current positions and boundary orientations in a translation table. Its access engine searches for a path through available tiles. If no ready gate fits, the reconfiguration engine selects a new corridor. It tries to serve as many blocked gates as possible and breaks ties by moving fewer patches.</p>
@@ -170,6 +161,7 @@
           <div><b>Before</b><div class="row"><i>Gap</i><span>a</span><span>b</span><span>c</span><span>d</span></div></div>
           <svg class="flow-arrow" aria-hidden="true" viewBox="0 0 48 20"><path d="M1 10h44m-8-8 8 8-8 8"/></svg>
           <div><b>One round later</b><div class="row"><span>a</span><span>b</span><span>c</span><span>d</span><i>Gap</i></div></div>
+          <figcaption>Four patches move one tile to the left in parallel. The gap crosses the row in one round.</figcaption>
         </figure>
         <p>RushHour coordinates these shifts across rows and columns so that the free tiles form a connected staircase after each move. Under the paper’s walking model, all shifts take place in one logical round. In the <a href="#example">opening example</a>, 36 logical qubits share a 7 × 7 grid. Initially, neither orange patch touches the 13 free tiles. Eight patches slide to bring the corridor to both qubits, opening a path for a controlled-NOT (CNOT) gate.</p>
       </section>
@@ -221,6 +213,7 @@
         <figure class="fixed results">
           <h3>Which layouts still compile with a fixed corridor?</h3>
           <div data-plot="fixed" aria-label="Share of configurations that still compile, grouped by tiles per logical qubit"></div>
+          <figcaption>Share of layouts that compile with a fixed corridor.</figcaption>
         </figure>
         <p>Yet even on tightly packed layouts, most gates reuse a path that is already available. Below two tiles per logical qubit, RushHour reshapes the corridor only <strong>once per 140 gates</strong> that use auxiliary qubits, on average. Patch motion accounts for 0.14% of occupied space–time in these layouts.</p>
       </section>

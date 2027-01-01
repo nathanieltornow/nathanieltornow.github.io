@@ -1,8 +1,8 @@
 (() => {
-  const purple = '#574cdc',
-    teal = '#0a8984',
-    ink = '#55596d',
-    orange = '#d36a2d';
+  const blue = '#295d88',
+    teal = '#147368',
+    ink = '#333639',
+    orange = '#af5017';
   function draw(root, width) {
     const name = root.dataset.plot;
     const data = results[name];
@@ -19,9 +19,9 @@
     };
     const label = (x, y, text, anchor = 'middle', fill = ink, weight = 475) =>
       add('text', { x, y, fill, 'font-weight': weight, 'text-anchor': anchor }, text);
-    const line = (x1, y1, x2, y2, stroke = '#e3e5ef', dash = 'none') =>
+    const line = (x1, y1, x2, y2, stroke = '#d9dbdc', dash = 'none') =>
       add('line', { x1, y1, x2, y2, stroke, 'stroke-dasharray': dash });
-    const bar = (x, y, w, h, fill) => add('rect', { x, y, width: w, height: h, fill, rx: 4 });
+    const bar = (x, y, w, h, fill) => add('rect', { x, y, width: w, height: h, fill, rx: 0 });
     const dot = (cx, cy, fill, r = 4.5) =>
       add('circle', { cx, cy, r, fill, stroke: 'white', 'stroke-width': 1.5 });
     const curve = (d, stroke) =>
@@ -58,9 +58,9 @@
       data.forEach((v, i) => {
         const y = 45 + i * 40;
         label(1, y + 5, labels[i], 'start', ink, 550);
-        bar(71, y - 9, w, 18, '#eeeff8');
-        bar(71, y - 9, (w * v) / 100, 18, purple);
-        label(width - 1, y + 5, Math.round(v) + '%', 'end', purple, 680);
+        bar(71, y - 9, w, 18, '#eeeef0');
+        bar(71, y - 9, (w * v) / 100, 18, blue);
+        label(width - 1, y + 5, Math.round(v) + '%', 'end', blue, 680);
       });
       return;
     }
@@ -84,7 +84,7 @@
       for (const value of [1, 1.25, 1.5, 1.75, 2, 2.25]) label(x(value), bottom + 21, value + '×');
       for (const [design, tint] of [
         ['LSQCA', orange],
-        ['RushHour', purple],
+        ['RushHour', blue],
       ]) {
         const points = data[design];
         const d = 'M' + left + ' ' + bottom + points.map(([v, p]) => 'H' + x(v) + 'V' + y(p)).join('');
@@ -100,18 +100,18 @@
       for (const [i, [k, value]] of data.entries()) {
         const x = left + (i + 0.5) * step,
           w = Math.min(46, step * 0.57);
-        bar(x - w / 2, y(value), w, bottom - y(value), purple);
-        label(x, y(value) - 9, value.toFixed(1) + '×', 'middle', purple, 670);
+        bar(x - w / 2, y(value), w, bottom - y(value), blue);
+        label(x, y(value) - 9, value.toFixed(1) + '×', 'middle', blue, 670);
         label(x, bottom + 21, k + '×');
       }
       axis('Chip size / physical minimum');
     } else if (name === 'overhead' || name === 'magic') {
       const slow = name === 'overhead';
-      const tint = slow ? purple : teal;
+      const tint = slow ? blue : teal;
       const y = slow ? vertical(5, [1, 2, 3, 4, 5], '×', 1) : vertical(10, [0, 2, 4, 6, 8, 10]);
       const x = (v) => left + ((v - 1) / 7.6) * (right - left);
       for (const value of [1, 2, 3, 4, 5, 6, 7, 8]) label(x(value), bottom + 21, value);
-      if (slow) line(left, bottom, right, bottom, purple, '4 4');
+      if (slow) line(left, bottom, right, bottom, blue, '4 4');
       const path = data.map(([a, b]) => [x(a), y(b)]);
       const d = 'M' + path.join(' L');
       add('path', { d: d + 'V' + bottom + 'H' + path[0][0] + 'Z', fill: tint, opacity: 0.07 });
@@ -136,11 +136,11 @@
       for (const v of qft ? [0, 10, 20, 30, 40, 50] : [0, 150, 300, 450, 600])
         label(x(v * 1000), bottom + 21, v ? v + 'k' : '0');
       const path = data.map(([p, t]) => [x(p), y(t)]);
-      curve('M' + path.join(' L'), purple);
-      path.forEach(([a, b]) => dot(a, b, purple, 3.8));
+      curve('M' + path.join(' L'), blue);
+      path.forEach(([a, b]) => dot(a, b, blue, 3.8));
       axis('Physical qubits');
-      const guide = line(0, 0, 0, bottom, purple, '3 4');
-      const current = dot(0, 0, purple, 6);
+      const guide = line(0, 0, 0, bottom, blue, '3 4');
+      const current = dot(0, 0, blue, 6);
       const note = document.createElement('output');
       root.append(note);
       root.setAttribute('role', 'slider');

@@ -90,13 +90,13 @@
   function place(node, x, y) {
     node.setAttribute('transform', 'translate(' + x + ' ' + y + ')');
   }
-  const rect = { x: -28, y: -28, width: 56, height: 56, rx: 9 };
+  const rect = { x: -28, y: -28, width: 56, height: 56, rx: 3 };
   const cells = new Map();
   const base = add('g', { id: 'corridor' });
   for (let y = 0; y < 5; y++)
     for (let x = 0; x < 6; x++) {
       const id = y * 10 + x;
-      const tile = add('rect', { ...rect, fill: '#7168ed' }, base);
+      const tile = add('rect', { ...rect, fill: '#416f97' }, base);
       place(tile, ...coord(id));
       cells.set(id, tile);
     }
@@ -107,7 +107,7 @@
     if (labels[i]) add('text', { y: 7, 'font-size': 21 }, g, labels[i]);
     const arrow = add(
       'path',
-      { d: 'M-8 0H8M2-6 8 0 2 6', fill: 'none', stroke: '#717ba9', 'stroke-width': 2.4 },
+      { d: 'M-8 0H8M2-6 8 0 2 6', fill: 'none', stroke: '#4a6074', 'stroke-width': 2.4 },
       g,
     );
     return { g, face, arrow };
@@ -162,7 +162,7 @@
       if (direct) {
         const badge = add('g', {}, lanes);
         place(badge, ...points[split]);
-        add('circle', { r: 18, fill: '#3329a2', stroke: '#99f9f1', 'stroke-width': 2 }, badge);
+        add('circle', { r: 18, fill: '#143a58', stroke: '#99f9f1', 'stroke-width': 2 }, badge);
         add('text', { fill: 'white', y: 5, 'font-size': 15 }, badge, second ? 'XX' : 'ZZ');
       }
     }
@@ -188,7 +188,7 @@
       );
       for (const [id, tile] of cells) {
         const stationary = layouts[layout].includes(id) && next.includes(id);
-        tile.setAttribute('fill', stationary ? 'transparent' : used.has(id) ? '#4940be' : '#7268eb');
+        tile.setAttribute('fill', stationary ? 'transparent' : used.has(id) ? '#244e71' : '#426e94');
       }
       previousRoute = key;
     }
@@ -199,9 +199,9 @@
       const { g, face, arrow } = patches[i];
       place(g, mix(x0, x1, shift), mix(y0, y1, shift));
       const hot = used.has(id) || ((s === 0 || s === 6) && labels[i] === 'a');
-      g.setAttribute('fill', hot ? '#5c2405' : '#303660');
-      face.setAttribute('fill', hot ? '#ff9654' : '#e9ecfa');
-      face.setAttribute('stroke', hot ? '#f77b38' : '#ced4ee');
+      g.setAttribute('fill', hot ? '#5c2405' : '#182430');
+      face.setAttribute('fill', hot ? '#f1a75e' : '#eef1f3');
+      face.setAttribute('stroke', hot ? '#bf6829' : '#a2afb9');
       const moving = id !== next[i] && !labels[i];
       arrow.setAttribute('opacity', moving ? 1 - ease((shift - 0.76) * 5) : 0);
       if (moving)
