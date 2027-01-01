@@ -14,7 +14,8 @@ function pubLinks(pub) {
   const links = [
     ['paper', pub.url],
     ['preprint', pub.preprint],
-    ['project', pub.project],
+    ['project page', pub.project],
+    ['interactive demo', pub.demo],
     ['slides', pub.slides],
     ['code', pub.code],
   ].filter(([, url]) => url);
@@ -32,7 +33,8 @@ function publicationList(publications) {
   const items = publications.map(p => {
     const links = pubLinks(p);
     const target = p.project || p.url || p.preprint;
-    const heading = target ? `<a href="${target}">${p.title}</a>` : p.title;
+    const preview = p.preview ? `<img class="project-preview" src="${p.preview}" alt="">` : '';
+    const heading = target ? `<a href="${target}">${preview}${p.title}</a>` : p.title;
     return `
         <li>
           <span class="venue">${p.venue}</span>
@@ -83,7 +85,7 @@ const html = `<!DOCTYPE html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${cv.name}</title>
-  <link rel="preload" href="rushhour/fonts/lmroman12-regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="fonts/LinBiolinum_R.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="paper.css">
   <link rel="stylesheet" href="portfolio.css">
 </head>

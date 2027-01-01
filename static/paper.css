@@ -1,28 +1,29 @@
 @font-face {
-  font-family: 'Latin Modern';
-  src: url(rushhour/fonts/lmroman12-regular.otf) format('opentype');
+  font-family: 'Linux Biolinum';
+  src: url(fonts/LinBiolinum_R.otf) format('opentype');
+  font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Latin Modern';
-  src: url(rushhour/fonts/lmroman12-bold.otf) format('opentype');
-  font-weight: bold;
+  font-family: 'Linux Biolinum';
+  src: url(fonts/LinBiolinum_RB.otf) format('opentype');
+  font-weight: 700;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Latin Modern';
-  src: url(rushhour/fonts/lmroman12-italic.otf) format('opentype');
+  font-family: 'Linux Biolinum';
+  src: url(fonts/LinBiolinum_RI.otf) format('opentype');
+  font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 @font-face {
-  font-family: 'LM Caps';
-  src: url(rushhour/fonts/lmromancaps10-regular.otf) format('opentype');
-  font-display: swap;
-}
-@font-face {
-  font-family: 'LM Typewriter';
-  src: url(rushhour/fonts/lmmono10-regular.otf) format('opentype');
+  font-family: 'Linux Biolinum';
+  src: url(fonts/LinBiolinum_RBO.otf) format('opentype');
+  font-weight: 700;
+  font-style: italic;
   font-display: swap;
 }
 
@@ -36,7 +37,7 @@
   --tint: #eaf0f5;
   color: var(--ink);
   background: #e8e8e5;
-  font: 18px/1.45 'Latin Modern', 'Times New Roman', serif;
+  font: 19px/1.45 'Linux Biolinum', sans-serif;
   font-kerning: normal;
   scroll-behavior: smooth;
 }
@@ -62,9 +63,9 @@ header { text-align: center }
   gap: 1em;
 }
 .running { border-bottom: 1px solid; padding-bottom: 4px; font-size: .94rem }
-.running > a, footer span { font-family: 'LM Caps', serif; letter-spacing: .055em; color: inherit }
+.running > a, footer span { font-variant-caps: small-caps; letter-spacing: .055em; color: inherit }
 .running span, footer a { font-style: italic }
-footer { margin-top: 2em; font-size: .92rem }
+footer { border-top: 1px solid; padding-top: .55em; margin-top: 2em; font-size: .92rem }
 h1 {
   margin: 1em auto .56em;
   font-size: clamp(29px, 3.85vw, 40px);

@@ -21,6 +21,14 @@ button svg, .arrow, .compiler svg, .flow-arrow {
 }
 #copy:hover, #replay:hover { text-decoration: underline; text-underline-offset: .2em }
 .citation-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1em }
+.running .home {
+  font-variant-caps: normal;
+  font-style: italic;
+  color: var(--accent);
+  letter-spacing: normal;
+  padding-block: .2em;
+}
+.running span { display: none }
 .affiliation { font-style: italic }
 .authors {
   display: flex;
@@ -148,7 +156,9 @@ h3 { font-size: 1rem; line-height: 1.35 }
 pre {
   border-block: 1px solid;
   padding: 1em 0;
-  font: .89rem/1.36 'LM Typewriter', monospace;
+  font-family: inherit;
+  font-size: .89rem;
+  line-height: 1.36;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
@@ -169,7 +179,7 @@ code { font: inherit }
 .jump { display: none }
 .program-list { border-left: 1px solid var(--line); padding: 14px 0 14px 12px }
 .list-label, .program-list button { display: flex; justify-content: space-between; align-items: center; gap: 5px }
-.list-label { margin: 5px 10px; font-family: 'LM Caps', serif; letter-spacing: .04em }
+.list-label { margin: 5px 10px; font-variant-caps: small-caps; letter-spacing: .04em }
 .original + .list-label { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 8px }
 .program-list button { text-align: left; width: 100%; padding: 6px 10px }
 .program-list button:hover { background: #f3f5f7 }
@@ -254,6 +264,8 @@ code { font: inherit }
   nav { gap: .66em }
 }
 @media print {
+  .running .home { display: none }
+  .running span { display: inline }
   .citation-heading { break-after: avoid }
   nav, #copy, #replay, footer, .stages:not([hidden]), .controls, .jump { display: none }
   .walkthrough:has(.stages:not([hidden])) .static { display: block }
