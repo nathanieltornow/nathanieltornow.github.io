@@ -1,0 +1,97 @@
+@font-face {
+  font-family: 'Latin Modern';
+  src: url(rushhour/fonts/lmroman12-regular.otf) format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Latin Modern';
+  src: url(rushhour/fonts/lmroman12-bold.otf) format('opentype');
+  font-weight: bold;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Latin Modern';
+  src: url(rushhour/fonts/lmroman12-italic.otf) format('opentype');
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'LM Caps';
+  src: url(rushhour/fonts/lmromancaps10-regular.otf) format('opentype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'LM Typewriter';
+  src: url(rushhour/fonts/lmmono10-regular.otf) format('opentype');
+  font-display: swap;
+}
+
+:root {
+  --ink: #171715;
+  --accent: #244e71;
+  --muted: #464745;
+  --line: #b1b2af;
+  --blue: #295d88;
+  --orange: #af5017;
+  --tint: #eaf0f5;
+  color: var(--ink);
+  background: #e8e8e5;
+  font: 18px/1.45 'Latin Modern', 'Times New Roman', serif;
+  font-kerning: normal;
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box }
+body, figure, p, h1, h2, h3, pre { margin: 0 }
+main {
+  max-width: 970px;
+  margin: 28px auto 44px;
+  padding: 48px min(9vw, 94px) 50px;
+  background: white;
+  box-shadow: 0 1px 9px #1112, 0 0 0 1px #1111;
+  counter-reset: section figure;
+}
+a { color: var(--accent); text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: .2em }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px }
+::selection { background: #dce8f2; color: #141412 }
+header { text-align: center }
+.running, footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+}
+.running { border-bottom: 1px solid; padding-bottom: 4px; font-size: .94rem }
+.running > a, footer span { font-family: 'LM Caps', serif; letter-spacing: .055em; color: inherit }
+.running span, footer a { font-style: italic }
+footer { margin-top: 2em; font-size: .92rem }
+h1 {
+  margin: 1em auto .56em;
+  font-size: clamp(29px, 3.85vw, 40px);
+  font-weight: normal;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+section { scroll-margin-top: 1.5em; margin-top: 2.15rem }
+h2 { font-size: 1.42rem; line-height: 1.21; text-wrap: balance; margin-bottom: .55em }
+@media screen and (max-width: 970px) {
+  main { margin: 0; padding: 38px 6%; box-shadow: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+}
+@page { size: A4; margin: 21mm }
+@media screen and (max-width: 680px) {
+  :root { font-size: 17px }
+  main { padding: 22px 5% 30px }
+  .running { font-size: .88rem }
+  h2 { font-size: 1.28rem }
+  footer { font-size: .83rem }
+}
+@media print {
+  :root { background: white; font-size: 11pt; print-color-adjust: exact }
+  main { padding: 0; margin: 0; box-shadow: none }
+  h1 { font-size: 23pt }
+  h2, h3 { break-after: avoid }
+  a { color: inherit }
+}
