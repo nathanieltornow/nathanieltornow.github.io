@@ -27,7 +27,7 @@ const newsHtml = (cv.news || []).map(n => `
           <span>${n.text}</span>
         </li>`).join('\n');
 
-function publicationList(title, publications) {
+function publicationList(publications) {
   if (!publications.length) return '';
   const items = publications.map(p => {
     const links = pubLinks(p);
@@ -37,7 +37,7 @@ function publicationList(title, publications) {
         <li>
           <span class="venue">${p.venue}</span>
           <div>
-            <h4>${heading}</h4>
+            <h3>${heading}</h3>
             <p class="authors">${authors(p.authors)}</p>${p.status ? `
             <p class="status">${p.status}</p>` : ''}${links ? `
             <div class="resources">${links}</div>` : ''}${p.note ? `
@@ -46,7 +46,6 @@ function publicationList(title, publications) {
         </li>`;
   }).join('\n');
   return `
-      <h3>${title}</h3>
       <ul class="publications">${items}
       </ul>`;
 }
@@ -119,7 +118,7 @@ const html = `<!DOCTYPE html>
     </section>
 
     <section id="publications">
-      <h2>Publications</h2>${publicationList('Preprints and Submissions', cv.publications.filter(p => p.category))}${publicationList('Peer-Reviewed Publications', cv.publications.filter(p => !p.category))}
+      <h2>Publications</h2>${publicationList(cv.publications.filter(p => !p.category))}
     </section>
 
     <section id="education">
