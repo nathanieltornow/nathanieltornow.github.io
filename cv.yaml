@@ -13,11 +13,11 @@ news:
   - date: Sep 2026
     text: Started at <a href="https://www.quera.com">QuEra</a> as a Scientific Software Engineer Intern.
   - date: May 2026
-    text: Presenting <a href="https://dse.in.tum.de/wp-content/uploads/2026/06/qtpu_osdi26.pdf">qTPU</a> at OSDI 2026 in Seattle.
+    text: Presenting <a href="https://dse.in.tum.de/wp-content/uploads/2026/06/qtpu_osdi26.pdf">qTPU</a> at <a href="https://www.usenix.org/conference/osdi26">OSDI 2026</a> in Seattle.
   - date: Apr 2026
     text: Nominated for the <a href="https://research.google/programs-and-events/phd-fellowship/">Google PhD Fellowship</a> by TU Munich.
   - date: Nov 2025
-    text: <a href="https://www.doi.org/10.1145/3712285.3759785">Qonductor</a> named a Best Student Paper Award Finalist at SC'25.
+    text: <a href="https://www.doi.org/10.1145/3712285.3759785">Qonductor</a> named a Best Student Paper Award Finalist at <a href="https://sc25.supercomputing.org/">SC'25</a>.
 publications:
   - title: "RushHour: A Dynamically Reconfigurable Lattice Surgery Architecture"
     authors:
@@ -26,6 +26,7 @@ publications:
       - Peter Wegmann
       - Pramod Bhatotia
     venue: ASPLOS'27
+    venueUrl: https://www.asplos-conference.org/asplos2027/
     preprint: https://arxiv.org/abs/2608.18985
     project: /rushhour/
     demo: /rushhour/#scheduling
@@ -58,6 +59,7 @@ publications:
       - Christian Mendl
       - Pramod Bhatotia
     venue: OSDI'26
+    venueUrl: https://www.usenix.org/conference/osdi26
     url: https://dse.in.tum.de/wp-content/uploads/2026/06/qtpu_osdi26.pdf
     code: https://github.com/TUM-DSE/qtpu
   - title: "Qonductor: A Cloud Orchestrator for Quantum Computing"
@@ -68,6 +70,7 @@ publications:
       - Dmitry Lugovoy
       - Pramod Bhatotia
     venue: SC'25
+    venueUrl: https://sc25.supercomputing.org/
     url: https://www.doi.org/10.1145/3712285.3759785
     code: https://github.com/manosgior/Qonductor-SC25
     slides: https://dse.in.tum.de/wp-content/uploads/2025/11/Qonductor-SC-2025-slides.pdf
@@ -79,6 +82,7 @@ publications:
       - Nathaniel Tornow
       - Pramod Bhatotia
     venue: OSDI'25
+    venueUrl: https://www.usenix.org/conference/osdi25
     url: https://www.usenix.org/conference/osdi25/presentation/giortamis
     code: https://github.com/TUM-DSE/QOS
     slides: https://dse.in.tum.de/wp-content/uploads/2025/07/QOS-OSDI-2025-slides.pdf
@@ -88,6 +92,7 @@ publications:
       - Emmanouil Giortamis
       - Pramod Bhatotia
     venue: PLDI'25
+    venueUrl: https://pldi25.sigplan.org/
     url: https://doi.org/10.1145/3729290
     code: https://github.com/TUM-DSE/qvm
     slides: https://docs.google.com/presentation/d/1xWrvSssuuQzs1peqt5TpN9HrQvoKM5VKe-6xOblAQ0E/edit?usp=sharing
@@ -100,6 +105,7 @@ publications:
       - Florin Dinu
       - Pramod Bhatotia
     venue: HPDC'23
+    venueUrl: https://doi.org/10.1145/3588195
     url: https://doi.org/10.1145/3588195.3592993
     code: https://github.com/TUM-DSE/FlexLog
     slides: https://dse.in.tum.de/wp-content/uploads/2023/08/FlexLog-HPDC23-presentation.pdf

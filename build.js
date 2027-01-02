@@ -32,12 +32,13 @@ function publicationList(publications) {
   if (!publications.length) return '';
   const items = publications.map(p => {
     const links = pubLinks(p);
+    const venue = p.venueUrl ? `<a href="${p.venueUrl}">${p.venue}</a>` : p.venue;
     const target = p.project || p.url || p.preprint;
     const preview = p.preview ? `<img class="project-preview" src="${p.preview}" alt="">` : '';
     const heading = target ? `<a href="${target}">${preview}${p.title}</a>` : p.title;
     return `
         <li>
-          <span class="venue">${p.venue}</span>
+          <span class="venue">${venue}</span>
           <div>
             <h3>${heading}</h3>
             <p class="authors">${authors(p.authors)}</p>${p.status ? `
